@@ -1,0 +1,55 @@
+# -------------------------
+# Ambientes Virtuais
+# -------------------------
+# Ignora a pasta do ambiente virtual que criamos
+venv/
+
+
+# -------------------------
+# Caches e arquivos compilados do Python
+# -------------------------
+# Ignora as pastas de cache do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+
+# -------------------------
+# Configurações de Editores e IDEs
+# -------------------------
+# VS Code
+.vscode/
+# PyCharm
+.idea/
+
+
+# -------------------------
+# Arquivos do Sistema Operacional
+# -------------------------
+# macOS
+.DS_Store
+# Windows
+Thumbs.db
+
+
+# -------------------------
+# Arquivos específicos do Streamlit
+# -------------------------
+# Pasta de configuração local do Streamlit
+.streamlit/
+
+
+# -------------------------
+# Arquivos de ambiente e segredos
+# -------------------------
+# Arquivos que guardam senhas, chaves de API, etc. (Muito importante ignorar!)
+.env
+.env.*
+
+
+# -------------------------
+# Outros
+# -------------------------
+# Checkpoints de Jupyter Notebook (caso use no futuro)
+.ipynb_checkpoints/
